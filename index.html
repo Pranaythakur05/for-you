@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 🤍</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="stars"></div>
+
+<div class="card">
+
+  <h1 id="greet"></h1>
+
+  <!-- GAME -->
+  <div id="game">
+    <p id="question"></p>
+    <div class="btns">
+      <button onclick="answerYes()">Yes</button>
+      <button onclick="answerNo()">No</button>
+    </div>
+  </div>
+
+  <!-- LOVE TEXT -->
+  <h2 id="loveText"></h2>
+  <div id="bigHeart">❤️</div>
+
+  <!-- MESSAGES -->
+  <p id="text"></p>
+  <p id="final"></p>
+
+  <!-- PHOTOS -->
+  <div class="photo-box" id="photoBox">
+    <img id="memoryPhoto" src="us1.jpg">
+    <span id="caption"></span>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
